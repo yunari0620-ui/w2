@@ -18,7 +18,7 @@ window.BIO_CONFIG = {
     avatarFrame: "static.gif", // Đường dẫn ảnh/GIF viền Discord (Avatar Decoration) cho avatar chính (để "" nếu không dùng ảnh)
     discordBorder: true, // true: bật viền phát sáng phong cách Discord quanh avatar chính
     name: "Yuna",
-    subtitle: "＞︿＜",
+    subtitle: "Thao Linh",
     initialViews: 3811,
     quote:
       "Đường đời lắm nỗi lo âu, mới đẻ thì bé sống lâu thì già",
